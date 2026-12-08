@@ -1,5 +1,7 @@
 # Branch Out and Back
 
+**Made for [Ink/Stitch](https://inkstitch.org) machine embroidery.**
+
 An Inkscape extension for embroidery paths. It folds a branch into its trunk so the two stitch out as one continuous line: up the trunk to the junction, out along the branch to its tip, back along the same line to the junction, then on along the rest of the trunk.
 
 ![Branch Out and Back demo](docs/demo.gif)
