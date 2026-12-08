@@ -2,6 +2,8 @@
 
 An Inkscape extension for embroidery paths. It folds a branch into its trunk so the two stitch out as one continuous line: up the trunk to the junction, out along the branch to its tip, back along the same line to the junction, then on along the rest of the trunk.
 
+![Branch Out and Back demo](docs/demo.gif)
+
 Menu: **Extensions > Map's Edge Tools > Embroidery > Stitch Paths > Branch Out and Back** (extension ID `maps_edge.branch_out_and_back`). It is also a button on the [Map's Edge Tool Panel](https://github.com/theRoadLessOrdinary/maps-edge-panel).
 
 ## Using it
